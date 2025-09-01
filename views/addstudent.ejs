@@ -1,0 +1,70 @@
+<%- include('./base/header.ejs') %>
+    <%- include('./base/nav.ejs') %>
+    <div class="container">
+        <div class="alert text-center bg-primary my-3" style="color:white">
+            <h5>Add Student</h5>
+        </div>
+    </div>
+    <div class="container">
+        <div class="row">
+            <div class="col">  <div class="d-flex justify-content-center align-items-center" style="height: 100%;">
+                <img src="https://media.licdn.com/dms/image/v2/D4E0BAQEwqT9FTq_atA/company-logo_200_200/company-logo_200_200/0/1722238025392/rd_engineering_college_logo?e=2147483647&v=beta&t=Ju80M_wJg8LjJ-ATb_G8KkqRmhRfdAvFG0un1wwej4M" alt="College Logo Placeholder" class="w-100">
+            </div></div>
+            <div class="col">
+                <form action="/add/student" method="post" enctype="multipart/form-data">
+                    <div>
+                        <label for="rollNo" class="form-label">Roll No</label>
+                        <input id="rollNo" type="text" class="form-control" name="rollNo">
+                    </div>
+                    <div>
+                        <label for="studentName" class="form-label">Student Name</label>
+                        <input id="studentName" type="text" class="form-control" name="studentName">
+                    </div>
+                    <div>
+                        <label for="fatherName" class="form-label">Father Name</label>
+                        <input id="fatherName" type="text" class="form-control" name="fatherName">
+                    </div>
+                    <div>
+                        <label for="course" class="form-label">Course</label><br>
+                        <select id="course" name="course" class="form-control">
+                            <option value="" disabled selected>Select a course</option>
+                            <option value="B-tech">B-tech</option>
+                            <option value="M-tech">M-tech</option>
+                            <option value="MCA">MCA</option>
+                            <option value="MBA">MBA</option>
+                            <option value="BCA">BCA</option>
+                            <option value="BBA">BBA</option>
+                            <option value="Circuit Theory">B.Com</option>
+                            <option value="Structural Analysis">B.Sc</option>
+                        </select>
+                    </div>
+                    <div>
+                        <label for="branch" class="form-label">Branch</label><br>
+                        <select id="branch" name="branch" class="form-control">
+                            <option value="" disabled selected>Select a branch</option>
+                            <option value="Computer Science">Computer Science</option>
+                            <option value="Mechanical Engineering">Mechanical Engineering</option>
+                            <option value="Electrical Engineering">Electrical Engineering</option>
+                            <option value="Civil Engineering">Civil Engineering</option>
+                        </select>
+                    </div>
+                    
+                    <div>
+                        <label for="yearOfAdmisson" class="form-label">Admission Year</label>
+                        <input id="yearOfAdmisson" type="text" class="form-control" name="yearOfAdmisson">
+                    </div>
+                    <div>
+                        <label for="selectStudentImage" class="form-label">Select Student Image</label>
+                        <input id="selectStudentImage" type="file" class="form-control" name="selectImage">
+                    </div>
+                    <input type="submit" value="Add Student" class="btn btn-warning w-100 my-3">
+                </form>
+            </div>
+            <div class=" col ">
+                  <div class="d-flex justify-content-center align-items-center" style="height: 100%;">
+            <img src="https://media.licdn.com/dms/image/v2/D4E0BAQEwqT9FTq_atA/company-logo_200_200/company-logo_200_200/0/1722238025392/rd_engineering_college_logo?e=2147483647&v=beta&t=Ju80M_wJg8LjJ-ATb_G8KkqRmhRfdAvFG0un1wwej4M" alt="College Logo Placeholder" class="w-100">
+        </div>
+            </div>
+        </div>
+    </div>
+        <%- include('./base/footer.ejs') %>

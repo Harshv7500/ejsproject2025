@@ -1,0 +1,77 @@
+<%- include('./base/header.ejs') %>
+    <%- include('./base/nav.ejs') %>
+        <div class="container">
+            <div class="alert text-center bg-primary my-3" style="color:white">
+                <h5>Edit Student</h5>
+            </div>
+        </div>
+        <div class="container">
+            <div class="row">
+                <div class="col"></div>
+                <div class="col">
+                    <form action="/edit/student/<%= student._id %>" method="post">
+                        <div>
+                            <label for="rollNo" class="form-label">Roll No</label>
+                            <input id="rollNo" type="text" class="form-control" name="rollNo"
+                                value="<%= student.rollNo %>">
+                        </div>
+                        <div>
+                            <label for="studentName" class="form-label">Student Name</label>
+                            <input id="studentName" type="text" class="form-control" name="studentName"
+                                value="<%= student.studentName %>">
+                        </div>
+                        <div>
+                            <label for="fatherName" class="form-label">Father Name</label>
+                            <input id="fatherName" type="text" class="form-control" name="fatherName"
+                                value="<%= student.fatherName %>">
+                        </div>
+                        <div>
+                            <label for="course" class="form-label">Course</label><br>
+                            <select id="course" name="course" class="form-control">
+                                <option value="" disabled <%=!student.course ? 'selected' : '' %>>Select a course
+                                </option>
+                                <option value="B-tech" <%=student.course==='B-tech' ? 'selected' : '' %>>B-tech</option>
+                                <option value="M-tech" <%=student.course==='M-tech' ? 'selected' : '' %>>M-tech</option>
+                                <option value="BCA" <%=student.course==='BCA' ? 'selected' : '' %>>BCA</option>
+                                <option value="MCA" <%=student.course==='MCA' ? 'selected' : '' %>>MCA</option>
+                                <option value="B.Com" <%=student.course==='B.Com' ? 'selected' : '' %>>B.Com</option>
+                                <option value="B.Sc" <%=student.course==='B.Sc' ? 'selected' : '' %>>B.Sc</option>
+                                <option value="M.Sc" <%=student.course==='M.Sc' ? 'selected' : '' %>>M.Sc</option>
+                                <option value="BBA" <%=student.course==='BBA' ? 'selected' : '' %>>BBA</option>
+                            </select>
+
+                        </div>
+                        <div>
+                            <label for="branch" class="form-label">Branch</label><br>
+                            <select id="branch" name="branch" class="form-control">
+                                <option value="" disabled <%=!student.branch ? 'selected' : '' %>>Select a branch
+                                </option>
+                                <option value="Computer Science" <%=student.branch==='Computer Science' ? 'selected'
+                                    : '' %>>Computer Science</option>
+                                <option value="Mechanical Engineering" <%=student.branch==='Mechanical Engineering'
+                                    ? 'selected' : '' %>>Mechanical Engineering</option>
+                                <option value="Electrical Engineering" <%=student.branch==='Electrical Engineering'
+                                    ? 'selected' : '' %>>Electrical Engineering</option>
+                                <option value="Civil Engineering" <%=student.branch==='Civil Engineering' ? 'selected'
+                                    : '' %>>Civil Engineering</option>
+                            </select>
+
+                        </div>
+                        <div>
+                            <label for="yearOfAdmisson" class="form-label">Admission Year</label>
+                            <input id="yearOfAdmisson" type="text" class="form-control" name="yearOfAdmisson"
+                                value="<%= student.yearOfAdmisson %>">
+                        </div>
+                        <input type="submit" value="Update Student" class="btn btn-warning w-100 my-3">
+                    </form>
+                </div>
+                <div class="col">
+                    <div class="d-flex justify-content-center align-items-center" style="height: 100%">
+                        <img src="https://media.licdn.com/dms/image/v2/D4E0BAQEwqT9FTq_atA/company-logo_200_200/company-logo_200_200/0/1722238025392/rd_engineering_college_logo?e=2147483647&v=beta&t=Ju80M_wJg8LjJ-ATb_G8KkqRmhRfdAvFG0un1wwej4M"
+                            alt="College Logo Placeholder" class="w-75">
+                    </div>
+                </div>
+            </div>
+        </div>
+        </div>
+        <%- include('./base/footer.ejs') %>
